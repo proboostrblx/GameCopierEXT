@@ -1,0 +1,13 @@
+---
+layout: null
+---
+{%- assign zip = "" -%}
+{%- for file in site.static_files -%}
+  {%- assign direct_path = file.name | prepend: '/downloads/' -%}
+  {%- assign extension = file.extname | downcase -%}
+  {%- if file.path == direct_path and extension == '.zip' -%}
+    {%- assign zip = file.name -%}
+    {%- break -%}
+  {%- endif -%}
+{%- endfor -%}
+{{ zip | jsonify }}

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Descarga GameCopier y consulta la guía de instalación de la extensión para copias de tus proyectos de Roblox Studio.">
+  <meta name="theme-color" content="#10091e">
+  <title>GameCopier — Descargar extensión para Roblox</title>
+  <link rel="stylesheet" href="./assets/style.css">
+  <script src="./assets/download.js" defer></script>
+</head>
+<body>
+  <header id="inicio">
+    <nav class="wrap glass" aria-label="Navegación principal">
+      <a class="brand" href="#inicio"><span aria-hidden="true">✦</span> GameCopier</a>
+      <div class="nav-links">
+        <a href="#descarga">Descarga</a>
+        <a href="#instalacion">Instalación</a>
+        <a href="#preguntas">Preguntas</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="descarga" aria-labelledby="titulo">
+      <div class="wrap hero-grid glass">
+        <div class="hero-copy">
+          <p class="kicker">Extensión de navegador para Roblox</p>
+          <h1 id="titulo">Game<span>Copier</span></h1>
+          <p class="lead">Crea copias de respaldo de tus propios proyectos de Roblox Studio y conserva versiones para seguir trabajando.</p>
+          <a class="download" id="download" href="./downloads/Game-Copier-1.2.zip" download>Download Extension</a>
+          <p id="download-status" role="status" hidden></p>
+        </div>
+        <div class="avatar-stage">
+          <img src="./assets/avatar.png" width="1100" height="1430" alt="Avatar de bloques flotando con pelo plateado, visor violeta y chaqueta negra">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="sobre">
+      <div class="wrap about-grid glass">
+        <h2 id="sobre">Copias de tus proyectos</h2>
+        <p>Guarda una versión antes de hacer cambios o prepara una copia de un proyecto que tienes permiso para editar.</p>
+      </div>
+    </section>
+
+    <section class="section" id="instalacion" aria-labelledby="guia">
+      <div class="wrap">
+        <h2 id="guia">Cómo instalar el ZIP</h2>
+        <p>Pasos para cargar una extensión desde un ZIP en Chrome de escritorio.</p>
+        <ol class="steps">
+          <li class="glass"><span class="number" aria-hidden="true">1</span><h3>Extrae el archivo</h3><p>Descarga el ZIP y extrae su contenido en una carpeta.</p></li>
+          <li class="glass"><span class="number" aria-hidden="true">2</span><h3>Abre las extensiones</h3><p>Escribe <code>chrome://extensions</code> en la barra de direcciones y activa <strong>Modo de desarrollador</strong>.</p></li>
+          <li class="glass"><span class="number" aria-hidden="true">3</span><h3>Carga la carpeta</h3><p>Selecciona <strong>Cargar descomprimida</strong> y elige la carpeta que contiene <code>manifest.json</code>.</p></li>
+        </ol>
+        <a href="https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#load-unpacked">Guía oficial de Chrome</a>
+      </div>
+    </section>
+
+    <section class="section" id="preguntas" aria-labelledby="faq">
+      <div class="wrap faq glass">
+        <h2 id="faq">Preguntas frecuentes</h2>
+        <details>
+          <summary>¿Es una extensión oficial de Roblox?</summary>
+          <p>GameCopier es un proyecto independiente de la comunidad.</p>
+        </details>
+        <details>
+          <summary>¿Con qué proyectos puedo usar GameCopier?</summary>
+          <p>Con tus propios proyectos de Roblox Studio o con proyectos que tengas permiso para copiar.</p>
+        </details>
+        <details>
+          <summary>¿Qué hago si Chrome no encuentra el manifiesto?</summary>
+          <p>Abre la carpeta que descomprimiste. Si contiene otra carpeta, entra en ella y busca <code>manifest.json</code>. Selecciona la carpeta que contiene ese archivo.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-line"><span>GameCopier · Proyecto independiente</span><a href="#inicio">Volver arriba</a></div>
+  </footer>
+</body>
+</html>
